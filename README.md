@@ -4,6 +4,8 @@
 
 # sound-direction-haptics
 
+[![ci](https://github.com/andrew-myers-collab/sound-direction-haptics/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/sound-direction-haptics/actions/workflows/ci.yml)
+
 ## Problem
 A person with hearing loss on one side, or in both ears, often cannot tell where a sound comes from.
 `sounddir` uses two microphones to estimate the direction of a sound from the time difference of arrival
