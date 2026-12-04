@@ -1,0 +1,6 @@
+two_sources.wav: LEFT -45.0 deg at 0.48 s (conf 1.00)
+  cue 0.53 s left motor 3 x 120 ms duty 1.00
+two_sources.wav: RIGHT +45.0 deg at 1.98 s (conf 1.00)
+  cue 2.03 s right motor 3 x 120 ms duty 1.00
+diffuse.wav: UNKNOWN at 0.98 s (DIR002)
+quiet.wav: no event

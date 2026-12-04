@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+demo-out/
+*.wav
+*.raw
+*.pcm
+cal.json
+.venv/

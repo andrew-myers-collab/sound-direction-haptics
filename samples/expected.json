@@ -1,0 +1,155 @@
+{
+ "burst_l60.wav": {
+  "events": [
+   {
+    "sector": "LEFT",
+    "angle": -60,
+    "tol": 5,
+    "code": null
+   }
+  ],
+  "cal": false
+ },
+ "burst_l30.wav": {
+  "events": [
+   {
+    "sector": "LEFT",
+    "angle": -30,
+    "tol": 5,
+    "code": null
+   }
+  ],
+  "cal": false
+ },
+ "burst_c0.wav": {
+  "events": [
+   {
+    "sector": "CENTER",
+    "angle": 0,
+    "tol": 5,
+    "code": null
+   }
+  ],
+  "cal": false
+ },
+ "burst_r30.wav": {
+  "events": [
+   {
+    "sector": "RIGHT",
+    "angle": 30,
+    "tol": 5,
+    "code": null
+   }
+  ],
+  "cal": false
+ },
+ "burst_r60.wav": {
+  "events": [
+   {
+    "sector": "RIGHT",
+    "angle": 60,
+    "tol": 5,
+    "code": null
+   }
+  ],
+  "cal": false
+ },
+ "clap_r45.wav": {
+  "events": [
+   {
+    "sector": "RIGHT",
+    "angle": 45,
+    "tol": 6,
+    "code": null
+   }
+  ],
+  "cal": false
+ },
+ "voice_l20.wav": {
+  "events": [
+   {
+    "sector": "LEFT",
+    "angle": -20,
+    "tol": 6,
+    "code": null
+   }
+  ],
+  "cal": false
+ },
+ "noisy_r30.wav": {
+  "events": [
+   {
+    "sector": "RIGHT",
+    "angle": 30,
+    "tol": 10,
+    "code": null
+   }
+  ],
+  "cal": false
+ },
+ "echo_l40.wav": {
+  "events": [
+   {
+    "sector": "LEFT",
+    "angle": -40,
+    "tol": 10,
+    "code": null
+   }
+  ],
+  "cal": false
+ },
+ "diffuse.wav": {
+  "events": [
+   {
+    "sector": "UNKNOWN",
+    "angle": null,
+    "tol": null,
+    "code": "DIR002"
+   }
+  ],
+  "cal": false
+ },
+ "tone3k_r30.wav": {
+  "events": [
+   {
+    "sector": "UNKNOWN",
+    "angle": null,
+    "tol": null,
+    "code": "DIR005"
+   }
+  ],
+  "cal": false
+ },
+ "two_sources.wav": {
+  "events": [
+   {
+    "sector": "LEFT",
+    "angle": -45,
+    "tol": 10,
+    "code": null
+   },
+   {
+    "sector": "RIGHT",
+    "angle": 45,
+    "tol": 10,
+    "code": null
+   }
+  ],
+  "cal": false
+ },
+ "quiet.wav": {
+  "events": [],
+  "cal": false
+ },
+ "r30_off.wav": {
+  "events": [
+   {
+    "sector": "RIGHT",
+    "angle": 30,
+    "tol": 5,
+    "code": null
+   }
+  ],
+  "cal": true
+ }
+}

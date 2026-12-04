@@ -1,0 +1,16 @@
+calibration: offset 2.0 samples (conf 1.00)
+burst_l60.wav    LEFT -60.0  expected LEFT -60 +/-5  OK
+burst_l30.wav    LEFT -30.0  expected LEFT -30 +/-5  OK
+burst_c0.wav     CENTER +0.0  expected CENTER +0 +/-5  OK
+burst_r30.wav    RIGHT +30.0  expected RIGHT +30 +/-5  OK
+burst_r60.wav    RIGHT +60.0  expected RIGHT +60 +/-5  OK
+clap_r45.wav     RIGHT +45.0  expected RIGHT +45 +/-6  OK
+voice_l20.wav    LEFT -20.0  expected LEFT -20 +/-6  OK
+noisy_r30.wav    RIGHT +30.1  expected RIGHT +30 +/-10  OK
+echo_l40.wav     LEFT -40.0  expected LEFT -40 +/-10  OK
+diffuse.wav      UNKNOWN DIR002  expected UNKNOWN DIR002  OK
+tone3k_r30.wav   UNKNOWN DIR005  expected UNKNOWN DIR005  OK
+two_sources.wav  LEFT -45.0, RIGHT +45.0  expected LEFT -45 +/-10, RIGHT +45 +/-10  OK
+quiet.wav        no event  expected no event  OK
+r30_off.wav      RIGHT +30.0  expected RIGHT +30 +/-5  OK
+14 file(s): 14 OK, 0 mismatch

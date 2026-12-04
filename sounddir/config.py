@@ -1,0 +1,20 @@
+# Shared constants. The firmware imports this file too.
+FS = 32000          # sample rate, Hz
+FRAME_N = 1024      # frame length, samples (32 ms)
+HOP = 512           # hop, samples (16 ms)
+BAND_LO = 300       # GCC band, Hz
+BAND_HI = 4000
+MASK_DB = 30        # drop bins this far below the strongest band bin
+CONF_MIN = 0.3      # lowest accepted R at the peak
+AMBIG_RATIO = 0.8   # second peak this close to the first means alias
+SECTOR_DEG = 15     # LEFT / RIGHT edge
+EVENT_DB = 15       # level above the noise floor that starts an event
+MIN_FRAMES = 3      # accepted frames needed for an answer
+HOLDOFF_S = 1.0     # lowest time between cue starts
+CLAMP_TOL = 1.05    # largest accepted |sin(angle)| before DIR003
+FLOOR_RISE = 0.01   # floor rise factor per non-event frame
+MIN_EVENT_S = 0.05  # shortest event
+GAP_S = 0.1         # gaps up to this length stay inside one event
+SPACING_MIN = 0.05  # allowed microphone spacing, m
+SPACING_MAX = 0.30
+SPACING_DEFAULT = 0.15
